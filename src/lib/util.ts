@@ -270,6 +270,8 @@ export function targetAssetsDir(
         return `${distDir(rootDir, configName)}/${targetName}.app/Contents/Resources`;
     } else if (platform === 'ios' && targetType === 'windowed-exe') {
         return `${distDir(rootDir, configName)}/${targetName}.app`;
+    } else if (platform === 'android' && targetType === 'windowed-exe') {
+        return `${distDir(rootDir, configName)}/${targetName}.assets`
     } else {
         return distDir(rootDir, configName);
     }
